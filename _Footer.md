@@ -1,0 +1,1 @@
+![espina de pescado](https://github.com/moniica12/proyecto-ppi-auto-clik/wiki/_new?wiki%5Bname%5D=_Footer)
